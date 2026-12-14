@@ -14,15 +14,8 @@ class Canvas
 public:
     //! Default destructor.
     virtual ~Canvas();
-    //! Create a canvas of a specific initial size displaying the given text string in the title bar.
-    //! \param width    Initial canvas width in pixels.
-    //! \param height   Initial canvas height in pixels.
-    //! \param title    Canvas title string.
-    void create(GLuint width, GLuint height, const std::string& title);
-    //! Receive window resize events.
-    //! \param width    New window width in pixels.
-    //! \param height   New window height in pixels.
-    void reshape(GLuint width, GLuint height);
+    //! Take ownership of one canvas and enter the event loop after glutInit.
+    static int run(std::unique_ptr<Canvas> canvas, int width, int height, const std::string& title);
     //! Receive a window refresh event and redraw the entire canvas.
     virtual void display() = 0;
     //! Receive and process keyboard input events.
@@ -37,8 +30,7 @@ public:
     //! \param x        Mouse X coordinate in pixels.
     //! \param y        Mouse Y coordinate in pixels.
     virtual void onMouseButton(int button, int state, int x, int y) = 0;
-    //! Access the singleton canvas instance.
-    static Canvas& GetInstance();
+    virtual void onMouseMotion(int, int) {}
 protected:
     //! Default constructor, protected for singleton object.
     Canvas();
@@ -52,26 +44,23 @@ protected:
     void clear();
     //! Show the canvas on the screen.
     void swapBuffers();
-    //! Draw a point on the canvas at the specified location using the given RGB color.
-    //! \param cx       Point center X coordinate in pixels.
-    //! \param cy       Point center Y coordinate in pixels.
-    //! \param red      Red component of the RGB color (0-255).
-    //! \param green    Green component of the RGB color (0-255).
-    //! \param blue     Blue component of the RGB color (0-255).
-    void drawPoint(GLint cx, GLint cy, GLubyte red, GLubyte green, GLubyte blue);
-    //! Draw a circle on the canvas at the specified location with the given radius and RGB color.
-    //! \param cx       Circle center X coordinate in pixels.
-    //! \param cy       Circle center Y coordinate in pixels.
-    //! \param radius   Circle radius in pixels.
-    //! \param red      Red component of the RGB color (0-255).
-    //! \param green    Green component of the RGB color (0-255).
-    //! \param blue     Blue component of the RGB color (0-255).
-    void drawCircle(GLint cx, GLint cy, GLuint radius, GLubyte red, GLubyte green, GLubyte blue);
-    //! Set the singleton canvas instance.
-    static void SetInstance(Canvas* instance);
-protected:
-    GLuint _width;
-    GLuint _height;
+    //! Draw with fractional pixel-center coordinates and an explicit size.
+    void drawPointPx(double x, double y, double diameter, GLubyte red, GLubyte green, GLubyte blue);
+    //! Draw a fractional circle with a screen-space stroke.
+    void drawCirclePx(double x, double y, double radius, double width,
+                      GLubyte red, GLubyte green, GLubyte blue);
+    virtual void onResize(int, int) {}
+    int _width;
+    int _height;
+private:
+    friend struct CanvasTestAccess;
+    bool create(int width, int height, const std::string& title);
+    void reshape(int width, int height);
+    static void GLUTCALLBACK displayCallback();
+    static void GLUTCALLBACK reshapeCallback(int width, int height);
+    static void GLUTCALLBACK mouseCallback(int button, int state, int x, int y);
+    static void GLUTCALLBACK motionCallback(int x, int y);
+    static void GLUTCALLBACK keyboardCallback(unsigned char key, int x, int y);
     static std::unique_ptr<Canvas> _instance;
 };
 

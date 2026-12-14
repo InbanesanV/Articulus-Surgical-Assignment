@@ -3,7 +3,17 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 2013
 VisualStudioVersion = 12.0.30626.0
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Assignment", "Assignment\Assignment.vcxproj", "{4551BB80-34F0-40F6-89B7-ECF3FC827D91}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CircleRasterization", "Assignment\Assignment.vcxproj", "{4551BB80-34F0-40F6-89B7-ECF3FC827D91}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BestFitCircle", "CircleFit\CircleFit.vcxproj", "{6676EF97-1F77-497F-BE18-4DB2F2AC4842}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GeometryTests", "Tests\GeometryTests.vcxproj", "{0A58D864-3E2F-468A-A560-71B0A12CA075}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ExpandedTests", "Tests\ExpandedTests.vcxproj", "{5D0F3A52-7B1C-4E0E-9A57-3C6D2F1B8E41}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CanvasTests", "Tests\CanvasTests.vcxproj", "{8E3B6C14-2D7A-4F59-B1C0-6A9D4E7F3B25}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SolverTests", "Tests\SolverTests.vcxproj", "{3C7F9A21-5B84-4D1E-8F26-A0E5C1B7D493}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +25,26 @@ Global
 		{4551BB80-34F0-40F6-89B7-ECF3FC827D91}.Debug|Win32.Build.0 = Debug|Win32
 		{4551BB80-34F0-40F6-89B7-ECF3FC827D91}.Release|Win32.ActiveCfg = Release|Win32
 		{4551BB80-34F0-40F6-89B7-ECF3FC827D91}.Release|Win32.Build.0 = Release|Win32
+		{6676EF97-1F77-497F-BE18-4DB2F2AC4842}.Debug|Win32.ActiveCfg = Debug|Win32
+		{6676EF97-1F77-497F-BE18-4DB2F2AC4842}.Debug|Win32.Build.0 = Debug|Win32
+		{6676EF97-1F77-497F-BE18-4DB2F2AC4842}.Release|Win32.ActiveCfg = Release|Win32
+		{6676EF97-1F77-497F-BE18-4DB2F2AC4842}.Release|Win32.Build.0 = Release|Win32
+		{0A58D864-3E2F-468A-A560-71B0A12CA075}.Debug|Win32.ActiveCfg = Debug|Win32
+		{0A58D864-3E2F-468A-A560-71B0A12CA075}.Debug|Win32.Build.0 = Debug|Win32
+		{0A58D864-3E2F-468A-A560-71B0A12CA075}.Release|Win32.ActiveCfg = Release|Win32
+		{0A58D864-3E2F-468A-A560-71B0A12CA075}.Release|Win32.Build.0 = Release|Win32
+		{5D0F3A52-7B1C-4E0E-9A57-3C6D2F1B8E41}.Debug|Win32.ActiveCfg = Debug|Win32
+		{5D0F3A52-7B1C-4E0E-9A57-3C6D2F1B8E41}.Debug|Win32.Build.0 = Debug|Win32
+		{5D0F3A52-7B1C-4E0E-9A57-3C6D2F1B8E41}.Release|Win32.ActiveCfg = Release|Win32
+		{5D0F3A52-7B1C-4E0E-9A57-3C6D2F1B8E41}.Release|Win32.Build.0 = Release|Win32
+		{8E3B6C14-2D7A-4F59-B1C0-6A9D4E7F3B25}.Debug|Win32.ActiveCfg = Debug|Win32
+		{8E3B6C14-2D7A-4F59-B1C0-6A9D4E7F3B25}.Debug|Win32.Build.0 = Debug|Win32
+		{8E3B6C14-2D7A-4F59-B1C0-6A9D4E7F3B25}.Release|Win32.ActiveCfg = Release|Win32
+		{8E3B6C14-2D7A-4F59-B1C0-6A9D4E7F3B25}.Release|Win32.Build.0 = Release|Win32
+		{3C7F9A21-5B84-4D1E-8F26-A0E5C1B7D493}.Debug|Win32.ActiveCfg = Debug|Win32
+		{3C7F9A21-5B84-4D1E-8F26-A0E5C1B7D493}.Debug|Win32.Build.0 = Debug|Win32
+		{3C7F9A21-5B84-4D1E-8F26-A0E5C1B7D493}.Release|Win32.ActiveCfg = Release|Win32
+		{3C7F9A21-5B84-4D1E-8F26-A0E5C1B7D493}.Release|Win32.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

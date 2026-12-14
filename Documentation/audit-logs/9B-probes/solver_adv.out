@@ -1,0 +1,54 @@
+﻿S1 near-parallel columns: accepted? relative solution error vs cond*eps
+   k   cond~2^k  accepted  rel.err      cond*eps   verdict
+    4         16   yes       1.68e-14    3.55e-15   ok
+    8    2.6e+02   yes       2.07e-14    5.68e-14   ok
+   12    4.1e+03   yes       1.14e-12    9.09e-13   ok
+   16    6.6e+04   yes       1.64e-11    1.46e-11   ok
+   20      1e+06   yes       4.44e-11    2.33e-10   ok
+   24    1.7e+07   no      (smallest/largest = 8.36e-09)
+   28    2.7e+08   no      (smallest/largest = 4.93e-10)
+   32    4.3e+09   no      (smallest/largest = 2.66e-11)
+   36    6.9e+10   no      (smallest/largest = 1.7e-12)
+   40    1.1e+12   no      (smallest/largest = 1.25e-13)
+   44    1.8e+13   no      (smallest/largest = 7.04e-15)
+S2 uniform scaling of a well-conditioned system (cond=1): is acceptance scale-invariant?
+  scale 2^-0   largest=3.16 smallest=3.16  -> accepted
+  scale 2^-10  largest=0.00309 smallest=0.00309  -> accepted
+  scale 2^-20  largest=3.02e-06 smallest=3.02e-06  -> accepted
+  scale 2^-24  largest=1.88e-07 smallest=1.88e-07  -> accepted
+  scale 2^-26  largest=4.71e-08 smallest=4.71e-08  -> accepted
+  scale 2^-27  largest=2.36e-08 smallest=2.36e-08  -> accepted
+  scale 2^-28  largest=1.18e-08 smallest=1.18e-08  -> REJECTED as rank deficient
+  FAIL: well-conditioned system rejected purely because of its absolute scale (2^-28)
+  scale 2^-30  largest=2.95e-09 smallest=2.95e-09  -> REJECTED as rank deficient
+  FAIL: well-conditioned system rejected purely because of its absolute scale (2^-30)
+  scale 2^-40  largest=2.88e-12 smallest=2.88e-12  -> REJECTED as rank deficient
+  FAIL: well-conditioned system rejected purely because of its absolute scale (2^-40)
+  scale 2^-60  largest=2.74e-18 smallest=2.74e-18  -> REJECTED as rank deficient
+  FAIL: well-conditioned system rejected purely because of its absolute scale (2^-60)
+S3 degenerate/non-finite rows
+  zero matrix                  solution=no largest=0 smallest=0
+  one zero column              solution=no largest=3.74166 smallest=0
+  identical columns            solution=no largest=5.2915 smallest=3.50621e-16
+  NaN entry                    solution=yes largest=1.41421 smallest=1
+  FAIL: NaN row produced a solution
+  inf entry                    solution=no largest=-nan(ind) smallest=0
+  1e300 entries (overflow)     solution=yes largest=1.73205e+300 smallest=1e+300
+      (informational) solution=yes
+  1e-300 entries (underflow)   solution=no largest=1.73205e-300 smallest=1e-300
+      (informational) solution=no
+S4 singular values vs exact integer-matrix reference (rows A, no RHS influence)
+  20000 matrices: worst relative error sigma_max 7.59e-16, sigma_min 1.08e-13 (at cond 1.65e+03; eps*cond=3.65e-13)
+S5 principal axis from atan2: normal=(-sin t, cos t) minimizes n'Sn
+  200000 scatter matrices: 0 with normal not on the minor axis; worst relative excess 0.000322
+S6 compensated sum (Kahan, not Neumaier)
+  Sum{1,1e16,1,-1e16} = 0 (exact 2)
+  Sum of 1e6 x 0.1 = 100000 (naive 100000.00000133288, exact 100000.00000000000555)
+S7 rank tolerance: max(sqrt(eps), 64*n*eps)
+  n=3          sqrt(eps)=1.49e-08  64*n*eps=4.26e-14  -> used 1.49e-08
+  n=20         sqrt(eps)=1.49e-08  64*n*eps=2.84e-13  -> used 1.49e-08
+  n=400        sqrt(eps)=1.49e-08  64*n*eps=5.68e-12  -> used 1.49e-08
+  n=1000000    sqrt(eps)=1.49e-08  64*n*eps=1.42e-08  -> used 1.49e-08
+  n=100000000  sqrt(eps)=1.49e-08  64*n*eps=1.42e-06  -> used 1.42e-06
+
+solver_adv: 5 failures

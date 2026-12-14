@@ -1,0 +1,165 @@
+Build started 14-12-2026 13:34:19.
+Logging verbosity is set to: Normal.
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" on node 1 (Rebuild target(s)).
+ValidateSolutionConfiguration:
+  Building solution configuration "Debug|Win32".
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" (1) is building "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Assignment.vcxproj" (2) on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\Assignment.tlog\Assignment.lastbuildstate".
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\Assignment.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\Assignment.tlog\unsuccessfulbuild".
+ClCompile:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _LIB /D GLUT_DISABLE_ATEXIT_HACK /D NOMINMAX /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\\" /Fd"D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\vc145.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:queue Canvas.cpp RasterMain.cpp RasterCanvas.cpp ..\Shared\Grid.cpp ..\Shared\CircleRasterizer.cpp
+  Canvas.cpp
+  RasterMain.cpp
+  RasterCanvas.cpp
+  Grid.cpp
+  CircleRasterizer.cpp
+  Generating Code...
+Link:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\bin\CircleRasterization.exe" /INCREMENTAL /ILK:"D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\CircleRasterization.ilk" /NOLOGO /LIBPATH:"D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\\" glut32.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\bin\CircleRasterization.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\bin\CircleRasterization.lib" /MACHINE:X86 "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\Canvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\RasterMain.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\RasterCanvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\Grid.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\CircleRasterizer.obj"
+  Assignment.vcxproj -> D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\bin\CircleRasterization.exe
+FinalizeBuildStatus:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\Assignment.tlog\unsuccessfulbuild".
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Debug\obj\Assignment.tlog\Assignment.lastbuildstate".
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment\Assignment.vcxproj" (Rebuild target(s)).
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" (1) is building "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\CircleFit.vcxproj" (3) on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\CircleFit.lastbuildstate".
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\unsuccessfulbuild".
+ClCompile:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /Od /Oy- /D NOMINMAX /D GLUT_DISABLE_ATEXIT_HACK /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\\" /Fd"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\vc145.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:queue main.cpp CircleFitCanvas.cpp ..\Assignment\Canvas.cpp ..\Shared\CircleFit.cpp ..\Shared\Grid.cpp
+  main.cpp
+  CircleFitCanvas.cpp
+  Canvas.cpp
+  CircleFit.cpp
+  Grid.cpp
+  Generating Code...
+Link:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.exe" /INCREMENTAL /ILK:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\BestFitCircle.ilk" /NOLOGO /LIBPATH:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\..\Assignment" glut32.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.lib" /MACHINE:X86 "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\main.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFitCanvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\Canvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\Grid.obj"
+  CircleFit.vcxproj -> D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.exe
+FinalizeBuildStatus:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\unsuccessfulbuild".
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\CircleFit.lastbuildstate".
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\CircleFit.vcxproj" (Rebuild target(s)).
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" (1) is building "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\GeometryTests.vcxproj" (4) on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\GeometryTests.tlog\GeometryTests.lastbuildstate".
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\GeometryTests.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\GeometryTests.tlog\unsuccessfulbuild".
+ClCompile:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /Od /Oy- /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\\" /Fd"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\vc145.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:queue GeometryTests.cpp ..\Shared\CircleFit.cpp ..\Shared\CircleRasterizer.cpp ..\Shared\Grid.cpp
+  GeometryTests.cpp
+  CircleFit.cpp
+  CircleRasterizer.cpp
+  Grid.cpp
+  Generating Code...
+Link:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\GeometryTests.exe" /INCREMENTAL /ILK:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\GeometryTests.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\GeometryTests.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\GeometryTests.lib" /MACHINE:X86 "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\GeometryTests.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\CircleFit.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\CircleRasterizer.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\Grid.obj"
+  GeometryTests.vcxproj -> D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\GeometryTests.exe
+FinalizeBuildStatus:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\GeometryTests.tlog\unsuccessfulbuild".
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj\GeometryTests.tlog\GeometryTests.lastbuildstate".
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\GeometryTests.vcxproj" (Rebuild target(s)).
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" (1) is building "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\ExpandedTests.vcxproj" (5) on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\ExpandedTests.tlog\ExpandedTests.lastbuildstate".
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\ExpandedTests.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\ExpandedTests.tlog\unsuccessfulbuild".
+ClCompile:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /Od /Oy- /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\\" /Fd"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\vc145.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:queue ExpandedTests.cpp ..\Shared\CircleFit.cpp ..\Shared\CircleRasterizer.cpp ..\Shared\Grid.cpp
+  ExpandedTests.cpp
+  CircleFit.cpp
+  CircleRasterizer.cpp
+  Grid.cpp
+  Generating Code...
+Link:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\ExpandedTests.exe" /INCREMENTAL /ILK:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\ExpandedTests.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\ExpandedTests.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\ExpandedTests.lib" /MACHINE:X86 "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\ExpandedTests.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\CircleFit.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\CircleRasterizer.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\Grid.obj"
+  ExpandedTests.vcxproj -> D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\ExpandedTests.exe
+FinalizeBuildStatus:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\ExpandedTests.tlog\unsuccessfulbuild".
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-expanded\ExpandedTests.tlog\ExpandedTests.lastbuildstate".
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\ExpandedTests.vcxproj" (Rebuild target(s)).
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" (1) is building "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\CanvasTests.vcxproj" (6) on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CanvasTests.tlog\CanvasTests.lastbuildstate".
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CanvasTests.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CanvasTests.tlog\unsuccessfulbuild".
+ClCompile:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /Od /Oy- /D NOMINMAX /D GLUT_DISABLE_ATEXIT_HACK /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\\" /Fd"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\vc145.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:queue CanvasTests.cpp ..\Assignment\RasterCanvas.cpp ..\CircleFit\CircleFitCanvas.cpp ..\Shared\CircleFit.cpp ..\Shared\CircleRasterizer.cpp ..\Shared\Grid.cpp
+  CanvasTests.cpp
+  RasterCanvas.cpp
+  CircleFitCanvas.cpp
+  CircleFit.cpp
+  CircleRasterizer.cpp
+  Grid.cpp
+  Generating Code...
+Link:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\CanvasTests.exe" /INCREMENTAL /ILK:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CanvasTests.ilk" /NOLOGO /LIBPATH:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\..\Assignment" kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\CanvasTests.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\CanvasTests.lib" /MACHINE:X86 "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CanvasTests.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\RasterCanvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CircleFitCanvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CircleFit.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CircleRasterizer.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\Grid.obj"
+  CanvasTests.vcxproj -> D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\CanvasTests.exe
+FinalizeBuildStatus:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CanvasTests.tlog\unsuccessfulbuild".
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-canvas\CanvasTests.tlog\CanvasTests.lastbuildstate".
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\CanvasTests.vcxproj" (Rebuild target(s)).
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" (1) is building "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\SolverTests.vcxproj" (7) on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\SolverTests.tlog\SolverTests.lastbuildstate".
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\SolverTests.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\SolverTests.tlog\unsuccessfulbuild".
+ClCompile:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /Od /Oy- /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\\" /Fd"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\vc145.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:queue SolverTests.cpp
+  SolverTests.cpp
+Link:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\SolverTests.exe" /INCREMENTAL /ILK:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\SolverTests.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\SolverTests.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\SolverTests.lib" /MACHINE:X86 "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\SolverTests.obj"
+  SolverTests.vcxproj -> D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\bin\SolverTests.exe
+FinalizeBuildStatus:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\SolverTests.tlog\unsuccessfulbuild".
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\Debug\obj-solver\SolverTests.tlog\SolverTests.lastbuildstate".
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\Tests\SolverTests.vcxproj" (Rebuild target(s)).
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\Assignment.sln" (Rebuild target(s)).
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+FileLogger wrote to: D:\Projects\Articulus Surgical Assignment\Documentation\audit-logs\9H\Debug-rebuild.log
+
+Time Elapsed 00:00:18.29

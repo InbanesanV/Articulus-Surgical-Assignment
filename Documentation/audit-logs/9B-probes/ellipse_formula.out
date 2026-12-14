@@ -1,0 +1,21 @@
+﻿E1 round trip on exact ellipses, unnormalized conic (center at origin): error vs axis ratio b/a
+  b/a=1       failures 0  major err 1.11e-16  minor rel err 1.11e-16  angle err 0
+  b/a=0.5     failures 0  major err 3.33e-16  minor rel err 2.22e-16  angle err 4.44e-16
+  b/a=0.01    failures 0  major err 1.04e-09  minor rel err 1.04e-09  angle err 4.44e-16
+  b/a=0.0001  failures 0  major err 0.135  minor rel err 0.135  angle err 4.44e-16
+  b/a=1e-06   failures 998  major err 4.12e+03  minor rel err 4.12e+03  angle err 4.44e-16
+E2 large common offset T: conversion without normalization (documented formulas as given) vs after subtracting the center estimate
+  T=100    direct: center err 4.02e-14 a 1 (want 1) b 0.5 (want 0.5) angle err 0
+  T=10000  direct: center err 4.07e-12 a 0.999999955 (want 1) b 0.499999978 (want 0.5) angle err 0
+  T=1e+06  direct: center err 5.21e-10 a 0.999511599 (want 1) b 0.4997558 (want 0.5) angle err 0
+  T=1e+07  direct: center err 0 a 0.984250984 (want 1) b 0.492125492 (want 0.5) angle err 0
+  T=1e+08  direct conversion REJECTED (rho<=0 or not elliptic)
+E3 near-circular: angle is indeterminate, axes must still be ordered a>=b and finite
+  b=1-0.001  -> ok a=0.99999999999999989 b=0.999 theta=0.3  (a>=b: yes)
+  b=1-1e-09  -> ok a=1 b=0.99999999900000014 theta=0.3  (a>=b: yes)
+  b=1-1e-15  -> ok a=1 b=0.99999999999999911 theta=0.313971  (a>=b: yes)
+  b=1-0      -> ok a=1 b=1 theta=1.5708  (a>=b: yes)
+E4 Fitzgibbon constraint 4ac-b^2=1: for any admissible conic the quadratic form is positive definite (ellipse) by construction -> hyperbola is unrepresentable
+  x^2-y^2=1 has 4AC-B^2=-4 -> constraint cannot be met (needs +1): fit would choose the best ELLIPSE, not reject
+
+ellipse_formula: 0 unexpected

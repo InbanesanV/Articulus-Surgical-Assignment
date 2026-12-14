@@ -1,0 +1,37 @@
+Build started 14-12-2026 13:31:50.
+Logging verbosity is set to: Normal.
+Project "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\CircleFit.vcxproj" on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\CircleFit.lastbuildstate".
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\unsuccessfulbuild".
+ClCompile:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /Od /Oy- /D NOMINMAX /D GLUT_DISABLE_ATEXIT_HACK /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\\" /Fd"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\vc145.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:queue main.cpp CircleFitCanvas.cpp ..\Assignment\Canvas.cpp ..\Shared\CircleFit.cpp ..\Shared\Grid.cpp
+  main.cpp
+  CircleFitCanvas.cpp
+  Canvas.cpp
+  CircleFit.cpp
+  Grid.cpp
+  Generating Code...
+Link:
+  D:\VisualStudio2026\Community\VC\Tools\MSVC\14.52.37025\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.exe" /INCREMENTAL /ILK:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\BestFitCircle.ilk" /NOLOGO /LIBPATH:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\..\Assignment" glut32.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.lib" /MACHINE:X86 "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\main.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFitCanvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\Canvas.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.obj"
+  "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\Grid.obj"
+  CircleFit.vcxproj -> D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\bin\BestFitCircle.exe
+FinalizeBuildStatus:
+  Deleting file "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\unsuccessfulbuild".
+  Touching "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\Debug\obj\CircleFit.tlog\CircleFit.lastbuildstate".
+Done Building Project "D:\Projects\Articulus Surgical Assignment\Assignment\CircleFit\CircleFit.vcxproj" (Rebuild target(s)).
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+FileLogger wrote to: D:\Projects\Articulus Surgical Assignment\Documentation\audit-logs\9G\CircleFit-Debug.log
+
+Time Elapsed 00:00:03.64

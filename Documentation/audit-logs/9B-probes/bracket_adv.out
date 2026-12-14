@@ -1,0 +1,6 @@
+﻿radius<=0.5  : 145882 circles with highlights, 120149 (82.36%) have r outside [inner,outer]; largest gap 0.7043  e.g. center (-0.753275,19.750486) r=0.359011
+radius<=1    : 153097 circles with highlights,  72759 (47.52%) have r outside [inner,outer]; largest gap 0.7061  e.g. center (20.037324,19.988959) r=0.727150
+radius<=2    : 167397 circles with highlights,  44103 (26.35%) have r outside [inner,outer]; largest gap 0.7035  e.g. center (-0.724604,19.760469) r=0.346874
+radius<=5    : 186510 circles with highlights,  19327 (10.36%) have r outside [inner,outer]; largest gap 0.6987  e.g. center (-1.487185,20.788767) r=1.627501
+radius<=15   : 195400 circles with highlights,   6439 (3.30%) have r outside [inner,outer]; largest gap 0.6977  e.g. center (20.788351,21.263023) r=2.186689
+r=0.1 at (10.3,10.2): cells=1 inner=0.360555128 outer=0.360555128

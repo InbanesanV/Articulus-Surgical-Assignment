@@ -1,0 +1,23 @@
+﻿A exact-lattice sweep: 56000000 cell decisions, 37493 exact ties
+B ulp-around-tie: 158546 exact ties checked, 0 bad
+C mirror/transpose symmetry: 12000000 cell pairs, 0 mismatches
+D r=0 at cell corner                               ->   4 cells bounds=yes
+D r=0 at -0.0                                      ->   1 cells bounds=yes
+D r=denorm                                         ->   1 cells bounds=yes
+D r=DBL_MAX                                        ->   0 cells bounds=none
+D center 1e15                                      ->   0 cells bounds=none
+D center -1e300 r 1e300                            ->  20 cells bounds=yes
+D center DBL_MAX r DBL_MAX                         ->  20 cells bounds=yes
+D center denorm                                    ->   7 cells bounds=yes
+D r just below tangent to cell (9.5,10 r=.5-ulp)   ->   1 cells bounds=yes
+D enclose whole grid                               ->   0 cells bounds=none
+D circle outside grid                              ->   0 cells bounds=none
+D center on corner r=0.5                           ->   4 cells bounds=yes
+D invalid NaN x    -> rejected
+D invalid inf y    -> rejected
+D invalid NaN r    -> rejected
+D invalid inf r    -> rejected
+D invalid neg r    -> rejected
+D invalid -0 r     -> accepted
+
+raster_adv: 0 failures

@@ -1,0 +1,81 @@
+﻿F1 translation (integer shifts are exact; error = algorithm only)
+  17pt  T=1000   center err 4.71e-14  radius err 0  rms err 0
+  17pt  T=1e+06  center err 3.76e-11  radius err 0  rms err 0
+  17pt  T=1e+09  center err 2.85e-08  radius err 0  rms err 4.44e-16
+  17pt  T=1e+12  center err 5.33e-05  radius err 0  rms err 1.87e-10
+  17pt T=1e+15 -> NumericalRange
+  13pt  T=1000   center err 4.17e-14  radius err 0  rms err 4.44e-16
+  13pt  T=1e+06  center err 1.44e-11  radius err 0  rms err 4.44e-16
+  13pt  T=1e+09  center err 1.95e-08  radius err 0  rms err 0
+  13pt  T=1e+12  center err 5.48e-05  radius err 0  rms err 4.68e-10
+  13pt T=1e+15 -> NumericalRange
+  5pt   T=1000   center err 4.26e-14  radius err 0  rms err 0
+  5pt   T=1e+06  center err 3.7e-11  radius err 0  rms err 0
+  5pt   T=1e+09  center err 4.26e-08  radius err 0  rms err 0
+  5pt   T=1e+12  center err 3.29e-05  radius err 0  rms err 2.77e-11
+  5pt T=1e+15 -> DegenerateGeometry
+F2 scale by powers of two
+  17pt  2^-1000 center err 0 radius err 0
+  17pt  2^-300  center err 0 radius err 0
+  17pt  2^-40   center err 0 radius err 0
+  17pt  2^40    center err 0 radius err 0
+  17pt  2^300   center err 0 radius err 0
+  17pt  2^1000  center err 0 radius err 0
+  5pt   2^-1000 center err 0 radius err 0
+  5pt   2^-300  center err 0 radius err 0
+  5pt   2^-40   center err 0 radius err 0
+  5pt   2^40    center err 0 radius err 0
+  5pt   2^300   center err 0 radius err 0
+  5pt   2^1000  center err 0 radius err 0
+F3 rotation/reflection/permutation/duplication
+  17pt: 200 permutations, worst deviation 1.59e-12
+F6 exact cocircular lattice sets
+  N=25      off=0        pts=12   center err 2.52e-32 radius err 0 rms 4.53e-16
+  N=25      off=1000     pts=12   center err 0 radius err 0 rms 4.53e-16
+  N=25      off=1e+06    pts=12   center err 0 radius err 0 rms 4.53e-16
+  N=65      off=0        pts=16   center err 0 radius err 1.78e-15 rms 0
+  N=65      off=1000     pts=16   center err 0 radius err 1.78e-15 rms 0
+  N=65      off=1e+06    pts=16   center err 0 radius err 1.78e-15 rms 0
+  N=325     off=0        pts=24   center err 1.8e-16 radius err 0 rms 2e-15
+  N=325     off=1000     pts=24   center err 0 radius err 0 rms 2e-15
+  N=325     off=1e+06    pts=24   center err 0 radius err 0 rms 2e-15
+  N=5525    off=0        pts=48   center err 2.69e-15 radius err 0 rms 7.5e-15
+  N=5525    off=1000     pts=48   center err 0 radius err 0 rms 7.5e-15
+  N=5525    off=1e+06    pts=48   center err 0 radius err 0 rms 7.5e-15
+  N=14365   off=0        pts=48   center err 3e-15 radius err 0 rms 2.27e-14
+  N=14365   off=1000     pts=48   center err 0 radius err 0 rms 2.27e-14
+  N=14365   off=1e+06    pts=48   center err 0 radius err 0 rms 2.27e-14
+F8 near-singular sagitta sweep (three points, exact answer known)
+  axis-aligned                   smallest accepted h=0.000316 (first reject at exponent 8), worst accepted radius rel err 5.39e-16, accept-after-reject events 0
+  translated 1e6                 smallest accepted h=0.000316 (first reject at exponent 8), worst accepted radius rel err 6.4e-08, accept-after-reject events 0
+  scaled 1e-6                    smallest accepted h=0.000316 (first reject at exponent 8), worst accepted radius rel err 5.39e-16, accept-after-reject events 0
+  scaled 1e6                     smallest accepted h=0.000316 (first reject at exponent 8), worst accepted radius rel err 5.39e-16, accept-after-reject events 0
+  rotated 37deg                  smallest accepted h=0.000316 (first reject at exponent 8), worst accepted radius rel err 3e-13, accept-after-reject events 0
+  T=1e6, S=1e3, rot              smallest accepted h=0.000316 (first reject at exponent 8), worst accepted radius rel err 2.07e-10, accept-after-reject events 0
+  boundary spread across transforms: 0.000316 .. 0.000316
+F13 collinear / one-ulp-off-collinear
+  exact line T=0      -> DegenerateGeometry
+  one-ulp bump  T=0      -> DegenerateGeometry
+  exact line T=1e+06  -> DegenerateGeometry
+  one-ulp bump  T=1e+06  -> DegenerateGeometry
+  exact line T=1e+09  -> DegenerateGeometry
+  one-ulp bump  T=1e+09  -> DegenerateGeometry
+F9 non-finite, overflow, denormal inputs
+  NaN x                        NonFiniteInput
+  +inf y                       NonFiniteInput
+  -inf x                       NonFiniteInput
+  offset overflow (+-1e308)    NumericalRange
+  1e308 square                 OK c=(5e+307,5e+307) R=7.07107e+307 rms=4.53e+291 
+  DBL_MAX corners              NumericalRange
+  denormal triangle            NumericalRange
+  denorm vs 1                  DegenerateGeometry
+  1e-300 right triangle        OK c=(5e-301,5e-301) R=7.07107e-301 rms=4.53e-317 
+  -0.0 coordinates             OK c=(0.5,0.5) R=0.707107 rms=4.53e-17 
+  all identical                InsufficientDistinctPoints
+  empty                        InsufficientDistinctPoints
+  two points                   InsufficientDistinctPoints
+  FAIL: denormal triangle radius wrong (denormals lose precision)
+F11/F12 random inputs: invariants + local-search comparison
+  1500 sets: 1 rejected, 0 output-inconsistent, 0 non-stationary, 0 beaten by random-start search (worst rel gap 0)
+
+fit_adv: 1 failures
